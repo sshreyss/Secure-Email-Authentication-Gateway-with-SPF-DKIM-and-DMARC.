@@ -1,0 +1,16 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.com; s=s1; 
+	t=1796762112; 
+	h=from:to:subject:date:message-id:mime-version:from:subject; 
+	bh=iQPesvYSGm0Rgzr3+x0mzvRoSXUmQkWVgdUD/lcCsZA=; 
+	b=oxzNfKagzFn4mborV3x3ovg1oQFfVYD4D6j4x3hQNrI6fOxULzFJFntzhCHfBBdfLnTBLFo8dIX3wbetaELIT8YOLq45nkhRNpCEekFW/cP5igzSYFeMCXOd1mTLH0EqdpsXxQh7QpaAc4QZvaeyK9vHXzSolNCbRFQx4vVhndNrYU4TbWhtmiysEGwcbwoEKtc3XimXotuCCFPQLLys7b/ZxuDQQ3tnE5r7Pd7Zj2VbAORMb9FVApcrk22afBufieqk5CXvMpa4iSlrt5M4yA66/2EsoBhAvDtUNnMQV4cwmhjBsYVZWIf7weGjf1+mQPCmX7e7G9oBgxsb72Lzxg==
+From: Alice <alice@example.com>
+To: bob@example.net
+Subject: Quarterly report
+Date: Wed, 09 Dec 2026 10:00:00 +0530
+Message-ID: <abc123@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hello Bob,
+
+Please find the report attached.
